@@ -1,3 +1,58 @@
+<div align="center">
+
+# 🐎 uma-wiki
+
+**育成机制 Wiki**
+
+![仓库](https://img.shields.io/badge/仓库-xf8410-8B5CF6?style=flat-square) ![分支](https://img.shields.io/badge/分支-3-10B981?style=flat-square) ![版本](https://img.shields.io/badge/版本-0-F59E0B?style=flat-square) ![CI](https://img.shields.io/badge/CI-1-3B82F6?style=flat-square)
+
+</div>
+
+---
+> 📌 **一句话定位**：育成机制 Wiki
+
+## 🧭 项目定位
+
+育成机制 Wiki 仓：条目化整理育成机制与攻略知识，CI 做格式校验与构建。
+
+## ✨ 核心功能
+- 机制条目- 攻略整理- CI 校验发布
+
+## 🌿 分支导览（共 3 个分支全览）
+
+<details open>
+<summary><b>点击收起/展开全部分支用途说明</b></summary>
+
+| 分支 | 用途说明 |
+|---|---|
+| `main` | 主干 |
+| `workbench/audit-fix` | 审计修复线 |
+| `workbench/wiki-v0` | v0 初版线 |
+
+</details>
+
+## 🏷️ 版本历史
+
+无 release。
+
+完整版本列表 ➡️ [Releases 页](../../releases)
+
+## ⚙️ CI 流水线（共 1 条）
+
+| 流水线 | 用途说明 |
+|---|---|
+| Wiki Build / Validate | 构建与校验流水线 |
+
+
+---
+
+## 📜 历史介绍存档
+
+> 以下为仓库原有介绍，**内容未删改**，仅移入存档区（新版介绍以本页上方为准）。
+
+<details>
+<summary><b>点击展开原 README</b></summary>
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +126,6 @@ export default defineConfig([
   },
 ])
 ```
+
+
+</details>
